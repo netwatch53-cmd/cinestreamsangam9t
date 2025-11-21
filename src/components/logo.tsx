@@ -14,7 +14,11 @@ const Logo = ({ className, ...props }: React.SVGProps<SVGSVGElement>) => {
         {...props}
       >
         <defs>
-            <filter id="logo-glow" x="-50%" y="-50%" width="200%" height="200%">
+            <linearGradient id="logo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="hsl(var(--primary))" />
+                <stop offset="100%" stopColor="hsl(var(--primary) / 0.5)" />
+            </linearGradient>
+             <filter id="logo-glow" x="-50%" y="-50%" width="200%" height="200%">
                 <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
                 <feMerge>
                     <feMergeNode in="coloredBlur"/>
@@ -22,19 +26,22 @@ const Logo = ({ className, ...props }: React.SVGProps<SVGSVGElement>) => {
                 </feMerge>
             </filter>
         </defs>
+        
+        {/* Play Icon Shape */}
         <path
-          d="M10 5 L 20 5 L 20 35 L 10 35 Z M 25 5 L 35 5 L 35 35 L 25 35 Z M 15 20 L 25 15 L 25 25 Z"
-          className="fill-primary transition-all duration-500 group-hover:fill-red-400"
+          d="M10 5 L 30 20 L 10 35 Z"
+          fill="url(#logo-gradient)"
+          className="transition-all duration-500 group-hover:opacity-80"
           style={{ filter: 'url(#logo-glow)' }}
         />
+
         <text
           x="42"
           y="29"
           fontFamily="var(--font-headline)"
           fontSize="24"
           fontWeight="bold"
-          className="fill-foreground transition-all duration-300 group-hover:text-white"
-          style={{ animation: 'logo-shine 2s infinite alternate' }}
+          className="fill-foreground transition-all duration-300 group-hover:fill-white"
         >
           CineStream
         </text>
