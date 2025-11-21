@@ -13,12 +13,17 @@ import Image from 'next/image';
 import { Button } from './ui/button';
 import { PlayCircle, Info } from 'lucide-react';
 import Link from 'next/link';
+import React from 'react';
 
 interface HeroSectionProps {
   content: Content[];
 }
 
 const HeroSection = ({ content }: HeroSectionProps) => {
+  const plugin = React.useRef(
+    Autoplay({ delay: 5000, stopOnInteraction: true })
+  );
+
   if (!content || content.length === 0) {
     return null;
   }
@@ -26,15 +31,13 @@ const HeroSection = ({ content }: HeroSectionProps) => {
   return (
     <div className="relative h-[60vh] md:h-[85vh] w-full">
       <Carousel
-        plugins={[
-          Autoplay({
-            delay: 5000,
-          }),
-        ]}
+        plugins={[plugin.current]}
         opts={{
           loop: true,
         }}
         className="h-full w-full"
+        onMouseEnter={plugin.current.stop}
+        onMouseLeave={plugin.current.reset}
       >
         <CarouselContent className="h-full">
           {content.map((item) => (
