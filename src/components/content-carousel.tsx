@@ -20,19 +20,19 @@ const ContentCarousel = ({ title, content }: ContentCarouselProps) => {
 
   return (
     <section>
-      <h2 className="text-2xl font-bold font-headline mb-4">{title}</h2>
+      <h2 className="text-2xl font-bold font-headline mb-6">{title}</h2>
       <Carousel
         opts={{
           align: 'start',
-          loop: true,
+          loop: content.length > 5, // Only loop if there are enough items
         }}
         className="w-full"
       >
-        <CarouselContent className="-ml-2 md:-ml-4">
+        <CarouselContent className="-ml-4 md:-ml-6">
           {content.map((item) => (
             <CarouselItem
               key={item.contentId}
-              className="pl-2 md:pl-4 basis-1/2 sm:basis-1/3 md:basis-1/4 lg:basis-1/5 xl:basis-1/6"
+              className="pl-4 md:pl-6 basis-1/2 sm:basis-1/3 md:basis-1/4 lg:basis-1/5 xl:basis-1/6"
             >
               <ContentCard content={item} />
             </CarouselItem>
