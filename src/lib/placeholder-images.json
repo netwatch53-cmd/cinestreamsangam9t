@@ -1,3 +1,148 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "banner-1",
+      "description": "Sci-fi city skyline",
+      "imageUrl": "https://images.unsplash.com/photo-1708871047163-f7e6120573b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzY2ktZmklMjBjaXR5fGVufDB8fHx8MTc2MzY1NDgwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sci-fi city"
+    },
+    {
+      "id": "banner-2",
+      "description": "Fantasy landscape",
+      "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW50YXN5JTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2MzU4OTI5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy landscape"
+    },
+    {
+      "id": "banner-3",
+      "description": "Action explosion",
+      "imageUrl": "https://images.unsplash.com/photo-1606004898841-706417f4e7e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhY3Rpb24lMjBleHBsb3Npb258ZW58MHx8fHwxNzYzNzA0OTI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "action explosion"
+    },
+    {
+      "id": "banner-4",
+      "description": "Anime characters",
+      "imageUrl": "https://images.unsplash.com/photo-1668119064420-fb738fb05e32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbmltZSUyMGNoYXJhY3RlcnN8ZW58MHx8fHwxNzYzNjUzOTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime characters"
+    },
+    {
+      "id": "thumb-1",
+      "description": "Portrait of a man",
+      "imageUrl": "https://images.unsplash.com/photo-1636377985931-898218afd306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM1OTUxOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "thumb-2",
+      "description": "Woman in a forest",
+      "imageUrl": "https://images.unsplash.com/photo-1529718836725-f449d3a52881?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMGZvcmVzdHxlbnwwfHx8fDE3NjM3MDQ5Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman forest"
+    },
+    {
+      "id": "thumb-3",
+      "description": "Abstract neon lights",
+      "imageUrl": "https://images.unsplash.com/photo-1534823983341-d4e6e4aa046c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxuZW9uJTIwbGlnaHRzfGVufDB8fHx8MTc2MzYzNDMzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon lights"
+    },
+    {
+      "id": "thumb-4",
+      "description": "Cyberpunk cityscape",
+      "imageUrl": "https://images.unsplash.com/photo-1601042879364-f3947d3f9c16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjeWJlcnB1bmslMjBjaXR5fGVufDB8fHx8MTc2MzY5MDUxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk city"
+    },
+    {
+      "id": "thumb-5",
+      "description": "Medieval knight",
+      "imageUrl": "https://images.unsplash.com/photo-1711523645098-838ccc182d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWRpZXZhbCUyMGtuaWdodHxlbnwwfHx8fDE3NjM2MzAzMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medieval knight"
+    },
+    {
+      "id": "thumb-6",
+      "description": "Spaceship interior",
+      "imageUrl": "https://images.unsplash.com/photo-1710617735946-cca4c22455f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcGFjZXNoaXAlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjM2MzQyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaceship interior"
+    },
+    {
+      "id": "thumb-7",
+      "description": "Detective in rain",
+      "imageUrl": "https://images.unsplash.com/photo-1707669290298-9808b60094e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkZXRlY3RpdmUlMjByYWlufGVufDB8fHx8MTc2MzcwNDkyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "detective rain"
+    },
+    {
+      "id": "thumb-8",
+      "description": "Samurai warrior",
+      "imageUrl": "https://images.unsplash.com/photo-1723164965274-5262a095ac54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzYW11cmFpJTIwd2FycmlvcnxlbnwwfHx8fDE3NjM2MjU5MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "samurai warrior"
+    },
+    {
+      "id": "thumb-9",
+      "description": "Zombie horde",
+      "imageUrl": "https://images.unsplash.com/photo-1721884258632-a93d386ababf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx6b21iaWUlMjBob3JkZXxlbnwwfHx8fDE3NjM3MDQ5Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "zombie horde"
+    },
+    {
+      "id": "thumb-10",
+      "description": "Magical creature",
+      "imageUrl": "https://images.unsplash.com/photo-1760772483446-8d1fdaad1f2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWdpY2FsJTIwY3JlYXR1cmV8ZW58MHx8fHwxNzYzNjU1MzUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "magical creature"
+    },
+    {
+      "id": "thumb-11",
+      "description": "High school romance",
+      "imageUrl": "https://images.unsplash.com/photo-1711993429172-6cbd0d4f9978?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzY2hvb2wlMjByb21hbmNlfGVufDB8fHx8MTc2MzcwNDkyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school romance"
+    },
+    {
+      "id": "thumb-12",
+      "description": "Sad drama character",
+      "imageUrl": "https://images.unsplash.com/photo-1637094233843-ede3a67eeb1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzYWQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM2NTkyODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sad portrait"
+    },
+    {
+      "id": "thumb-13",
+      "description": "Nature documentary",
+      "imageUrl": "https://images.unsplash.com/photo-1520808663317-647b476a81b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxuYXR1cmUlMjBhbmltYWx8ZW58MHx8fHwxNzYzNzA0OTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nature animal"
+    },
+    {
+      "id": "thumb-14",
+      "description": "Historical figure",
+      "imageUrl": "https://images.unsplash.com/photo-1680638862735-81f9859b0b8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoaXN0b3JpY2FsJTIwZmlndXJlfGVufDB8fHx8MTc2MzcwNDkyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "historical figure"
+    },
+    {
+      "id": "thumb-15",
+      "description": "Family comedy",
+      "imageUrl": "https://images.unsplash.com/photo-1531983412531-1f49a365ffed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYXBweSUyMGZhbWlseXxlbnwwfHx8fDE3NjM2MjQ4NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy family"
+    },
+    {
+      "id": "thumb-16",
+      "description": "Anime hero pose",
+      "imageUrl": "https://images.unsplash.com/photo-1668119064420-fb738fb05e32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmltZSUyMGhlcm98ZW58MHx8fHwxNzYzNzA0OTI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime hero"
+    },
+    {
+      "id": "thumb-17",
+      "description": "Mecha robot",
+      "imageUrl": "https://images.unsplash.com/photo-1632143353762-c1789e69605a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWNoYSUyMHJvYm90fGVufDB8fHx8MTc2MzcwNDY4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mecha robot"
+    },
+    {
+      "id": "thumb-18",
+      "description": "Isekai world",
+      "imageUrl": "https://images.unsplash.com/photo-1514539079130-25950c84af65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYW50YXN5JTIwd29ybGR8ZW58MHx8fHwxNzYzNjMyODI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy world"
+    },
+    {
+      "id": "thumb-19",
+      "description": "Korean drama lead",
+      "imageUrl": "https://images.unsplash.com/photo-1555892732-311de32c2aff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxrb3JlYW4lMjBjb3VwbGV8ZW58MHx8fHwxNzYzNzA0OTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "korean couple"
+    },
+    {
+      "id": "thumb-20",
+      "description": "Chinese historical drama",
+      "imageUrl": "https://images.unsplash.com/photo-1631101642393-f296dcd85afd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGluZXNlJTIwZHluYXN0eXxlbnwwfHx8fDE3NjM3MDQ5Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chinese dynasty"
+    }
+  ]
 }
