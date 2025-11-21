@@ -114,7 +114,7 @@ const prompt = ai.definePrompt({
   - Content ID: {{this.contentId}}, Content Type: {{this.contentType}}, Genres: {{this.genre}}, Release Year: {{this.releaseYear}}, Rating: {{this.rating}}, Description: {{this.description}}
   {{/each}}
 
-  Based on this information, recommend content to the user. Use the chooseRecommendationCriteria tool to determine the best criteria to use for recommendations. Provide a reason for each recommendation.
+  Based on this information, recommend content to the user. Use the chooseRecommendationCriteria tool to determine the best criteria to use for recommendations, and then use that criteria to make your recommendations. Provide a reason for each recommendation.
   `, // eslint-disable-line max-len
 });
 
