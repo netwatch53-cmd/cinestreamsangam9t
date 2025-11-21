@@ -145,7 +145,7 @@ export const content: Content[] = [
     bannerUrl: getImage('banner-3'),
     bannerHint: getHint('banner-3'),
     trailerUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-    isFeatured: false,
+    isFeatured: true,
     isTrending: true,
   },
   {
