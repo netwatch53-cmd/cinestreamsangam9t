@@ -2,9 +2,9 @@
 
 import placeholderImages from './placeholder-images.json';
 
-const getImage = (id: string) =>
+export const getImage = (id: string) =>
   placeholderImages.placeholderImages.find((img) => img.id === id)?.imageUrl || '';
-const getHint = (id: string) =>
+export const getHint = (id: string) =>
   placeholderImages.placeholderImages.find((img) => img.id === id)?.imageHint || '';
 
 
@@ -465,6 +465,74 @@ export const content: Content[] = [
     cast: ['Eliot Ness', 'Al Capone', 'Jimmy Malone'],
     thumbnailUrl: getImage('thumb-7'),
     thumbnailHint: getHint('thumb-7'),
+    bannerUrl: '',
+    bannerHint: '',
+    trailerUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+    isFeatured: false,
+    isTrending: true,
+  },
+  {
+    contentId: '26',
+    title: 'Arcane Echoes',
+    type: 'anime',
+    description: 'In a world where magic is powered by sound, a gifted songstress uncovers an ancient melody that could either save her world or shatter it.',
+    genre: ['Anime', 'Fantasy', 'Music'],
+    releaseYear: '2023',
+    rating: '9.1',
+    cast: ['Lyra', 'Kael', 'Maestro'],
+    thumbnailUrl: getImage('thumb-16'),
+    thumbnailHint: getHint('thumb-16'),
+    bannerUrl: '',
+    bannerHint: '',
+    trailerUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+    isFeatured: false,
+    isTrending: true,
+  },
+  {
+    contentId: '27',
+    title: 'Clockwork City',
+    type: 'anime',
+    description: 'A young inventor and his automaton companion explore a sprawling city built entirely of gears and clockwork, uncovering the dark secrets at its heart.',
+    genre: ['Anime', 'Steampunk', 'Adventure'],
+    releaseYear: '2022',
+    rating: '8.9',
+    cast: ['Leo', 'G.E.A.R.', 'Professor Cogsworth'],
+    thumbnailUrl: getImage('thumb-17'),
+    thumbnailHint: getHint('thumb-17'),
+    bannerUrl: '',
+    bannerHint: '',
+    trailerUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+    isFeatured: false,
+    isTrending: false,
+  },
+  {
+    contentId: '28',
+    title: 'The Vineyard',
+    type: 'drama',
+    description: 'A family-run vineyard in the heart of Italy becomes a battlefield of ambition, love, and betrayal when the patriarch announces his retirement.',
+    genre: ['Drama', 'Family', 'Romance'],
+    releaseYear: '2024',
+    rating: '8.8',
+    cast: ['Marco Rossi', 'Sofia Bianchi', 'Luca Moretti'],
+    thumbnailUrl: getImage('thumb-11'),
+    thumbnailHint: getHint('thumb-11'),
+    bannerUrl: '',
+    bannerHint: '',
+    trailerUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+    isFeatured: false,
+    isTrending: true,
+  },
+  {
+    contentId: '29',
+    title: 'The Crown of Lions',
+    type: 'drama',
+    description: 'A historical epic about the rise and fall of a powerful medieval dynasty, filled with political intrigue, epic battles, and tragic romance.',
+    genre: ['Drama', 'History', 'War'],
+    releaseYear: '2023',
+    rating: '9.2',
+    cast: ['King Alistair', 'Queen Isolde', 'Lord Valerius'],
+    thumbnailUrl: getImage('thumb-14'),
+    thumbnailHint: getHint('thumb-14'),
     bannerUrl: '',
     bannerHint: '',
     trailerUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
