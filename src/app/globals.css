@@ -95,6 +95,17 @@
   }
 }
 
+@keyframes slide-in-bottom {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
 
 .footer-container {
   @apply bg-gradient-to-b from-background to-[#02001a] border-t border-white/10 py-12 md:py-16;
@@ -165,3 +176,14 @@
 .footer-copyright-bar {
   @apply mt-12 pt-6 border-t border-white/10;
 }
+
+
+.animate-slide-in-bottom {
+  animation: slide-in-bottom 0.7s forwards;
+  animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.animation-delay-300 { animation-delay: 300ms; }
+.animation-delay-500 { animation-delay: 500ms; }
+.animation-delay-700 { animation-delay: 700ms; }
+
