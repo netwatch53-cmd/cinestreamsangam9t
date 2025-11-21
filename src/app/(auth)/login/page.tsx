@@ -33,7 +33,6 @@ export default function LoginPage() {
   });
 
   function onSubmit(values: z.infer<typeof formSchema>) {
-    console.log(values);
     // Handle login logic here
   }
 

@@ -42,7 +42,7 @@ export default function RootLayout({
         )}
       >
         <Header />
-        <main className="min-h-[calc(100vh-8rem)]">{children}</main>
+        <main>{children}</main>
         <Footer />
         <Toaster />
       </body>
