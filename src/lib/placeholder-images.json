@@ -167,6 +167,24 @@
       "description": "Cold war spy thriller",
       "imageUrl": "https://images.unsplash.com/photo-1521737451536-00a86f831a29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcHklMjB0aHJpbGxlcnxlbnwwfHx8fDE3NjM3MDQ5Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "spy thriller"
+    },
+    {
+      "id": "thumb-24",
+      "description": "Giant combat robot in a city",
+      "imageUrl": "https://images.unsplash.com/photo-1701402636423-0d0139e83870?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWNoYSUyMHJvYm90fGVufDB8fHx8MTc2Mzc4ODcwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mecha robot"
+    },
+    {
+      "id": "thumb-25",
+      "description": "Anime swordsman with a spirit blade",
+      "imageUrl": "https://images.unsplash.com/photo-1681903939108-727824b21652?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbmltZSUyMHN3b3Jkc21hbnxlbnwwfHx8fDE3NjM3ODg3MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime swordsman"
+    },
+    {
+      "id": "thumb-26",
+      "description": "Anime singer on a futuristic stage",
+      "imageUrl": "https://images.unsplash.com/photo-1598387993441-a364f854c3e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbmltZSUyMHNpbmdlcnxlbnwwfHx8fDE3NjM3ODg3MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anime singer"
     }
   ]
 }
