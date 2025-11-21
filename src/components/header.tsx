@@ -72,7 +72,7 @@ const Header = () => {
             <Link href="/" className="mr-6 flex items-center space-x-2">
                 <Logo />
             </Link>
-            <nav className="hidden lg:flex items-center space-x-6 text-sm font-medium">
+            <nav className="hidden lg:flex items-center space-x-6 text-sm font-medium navbar-glow">
                 {navLinks.map((link) => (
                 <NavLink key={link.href} {...link} />
                 ))}

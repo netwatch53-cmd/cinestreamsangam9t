@@ -190,3 +190,7 @@
 .header-glow {
     box-shadow: 0 2px 20px -2px hsl(var(--primary) / 0.4);
 }
+
+.navbar-glow {
+    text-shadow: 0 0 8px hsl(var(--primary) / 0.5);
+}
