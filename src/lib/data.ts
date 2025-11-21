@@ -1,4 +1,5 @@
 
+
 import placeholderImages from './placeholder-images.json';
 
 const getImage = (id: string) =>
@@ -357,7 +358,7 @@ export const genres: Genre[] = [
     { id: '8', name: 'Crime', image: getImage('thumb-7'), imageHint: getHint('thumb-7') },
     { id: '9', name: 'Thriller', image: getImage('thumb-6'), imageHint: getHint('thumb-6') },
     { id: '10', name: 'History', image: getImage('thumb-20'), imageHint: getHint('thumb-20') },
-]
+];
 
 export const users = [
   {

@@ -5,10 +5,12 @@ import Link from 'next/link';
 import {
   Clapperboard,
   Film,
+  Flame,
   Home,
   LayoutGrid,
   Menu,
   Search,
+  Sparkles,
   Tv,
   User,
 } from 'lucide-react';
@@ -25,6 +27,8 @@ const navLinks = [
   { href: '/series', label: 'Series', icon: Tv },
   { href: '/anime', label: 'Anime', icon: Clapperboard },
   { href: '/genres', label: 'Genres', icon: LayoutGrid },
+  { href: '/search?trending=true', label: 'Trending', icon: Flame },
+  { href: '/search?new=true', label: 'New Releases', icon: Sparkles },
 ];
 
 const NavLink = ({
@@ -68,7 +72,7 @@ const Header = () => {
             <Link href="/" className="mr-6 flex items-center space-x-2">
                 <Logo />
             </Link>
-            <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
+            <nav className="hidden lg:flex items-center space-x-6 text-sm font-medium">
                 {navLinks.map((link) => (
                 <NavLink key={link.href} {...link} />
                 ))}
@@ -77,7 +81,7 @@ const Header = () => {
 
 
         {/* Mobile Header */}
-        <div className="md:hidden ml-auto">
+        <div className="lg:hidden ml-auto">
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
@@ -99,7 +103,7 @@ const Header = () => {
           </Sheet>
         </div>
 
-        <div className="hidden md:flex flex-1 items-center justify-end space-x-4">
+        <div className="hidden lg:flex flex-1 items-center justify-end space-x-4">
           <div className="relative w-full max-w-xs">
             <Input 
               type="search" 
