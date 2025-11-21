@@ -1,6 +1,7 @@
 'use client'
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
+import { useSearchParams } from 'next/navigation';
 import { content, genres } from '@/lib/data';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
@@ -12,12 +13,20 @@ const contentTypes = ['movie', 'series', 'anime', 'drama'];
 const years = Array.from(new Set(content.map(c => c.releaseYear))).sort((a,b) => parseInt(b) - parseInt(a));
 
 export default function SearchPage() {
+    const searchParams = useSearchParams();
     const [searchTerm, setSearchTerm] = useState('');
     const [filters, setFilters] = useState({
         genre: 'all',
         type: 'all',
         year: 'all',
     });
+
+    useEffect(() => {
+        const genreFromParams = searchParams.get('genre');
+        if (genreFromParams) {
+            setFilters(prev => ({ ...prev, genre: genreFromParams }));
+        }
+    }, [searchParams]);
 
     const handleFilterChange = (filterName: string, value: string) => {
         setFilters(prev => ({ ...prev, [filterName]: value }));

@@ -16,9 +16,9 @@ export default function Home() {
   const dramas = content.filter((item) => item.type === 'drama');
 
   return (
-    <div className="flex flex-col space-y-16">
+    <div className="flex flex-col">
       <HeroSection content={featuredContent} />
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 space-y-12 py-16">
         <ContentCarousel title="Trending Now" content={trendingContent} />
         <PersonalizedRecommendations />
         <ContentCarousel title="New Releases" content={newReleases} />
