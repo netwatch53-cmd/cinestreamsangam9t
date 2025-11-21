@@ -66,7 +66,7 @@ const NavLink = ({
 
 const Header = () => {
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-background/80 backdrop-blur-xl">
+    <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-background/80 backdrop-blur-xl header-glow">
       <div className="container flex h-16 items-center mx-auto">
         <div className="flex items-center">
             <Link href="/" className="mr-6 flex items-center space-x-2">

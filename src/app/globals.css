@@ -187,3 +187,6 @@
 .animation-delay-500 { animation-delay: 500ms; }
 .animation-delay-700 { animation-delay: 700ms; }
 
+.header-glow {
+    box-shadow: 0 2px 20px -2px hsl(var(--primary) / 0.4);
+}
