@@ -2,6 +2,7 @@
 
 
 
+
 import placeholderImages from './placeholder-images.json';
 
 export const getImage = (id: string) =>
@@ -538,7 +539,7 @@ export const content: Content[] = [
     bannerUrl: getImage('banner-2'),
     bannerHint: getHint('banner-2'),
     trailerUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
-    isFeatured: false,
+    isFeatured: true,
     isTrending: true,
   },
   {
