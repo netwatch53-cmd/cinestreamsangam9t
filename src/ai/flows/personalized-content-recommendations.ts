@@ -73,18 +73,22 @@ const chooseRecommendationCriteria = ai.defineTool({
   }),
   outputSchema: z.enum(['genre', 'actors', 'directors', 'releaseYear']),
 }, async (input) => {
-  // In a real implementation, this would use a more sophisticated algorithm
-  // to choose the best recommendation criteria based on the user\'s viewing
-  // history and preferences.
-  if (input.preferences.favoriteGenres.length > 0) {
+  try {
+    // In a real implementation, this would use a more sophisticated algorithm
+    // to choose the best recommendation criteria based on the user\'s viewing
+    // history and preferences.
+    if (input.preferences.favoriteGenres.length > 0) {
+      return 'genre';
+    } else if (input.preferences.favoriteActors.length > 0) {
+      return 'actors';
+    } else if (input.preferences.favoriteDirectors.length > 0) {
+      return 'directors';
+    }
+  } catch (e) {
+    // fallback to genre
     return 'genre';
-  } else if (input.preferences.favoriteActors.length > 0) {
-    return 'actors';
-  } else if (input.preferences.favoriteDirectors.length > 0) {
-    return 'directors';
-  } else {
-    return 'releaseYear';
   }
+  return 'releaseYear';
 });
 
 const prompt = ai.definePrompt({
