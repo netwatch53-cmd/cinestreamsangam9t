@@ -23,7 +23,7 @@ const ContentCard = ({ content }: { content: Content }) => {
         </div>
         <div className={cn(
             "absolute inset-0 rounded-lg ring-2 ring-transparent transition-all duration-300",
-            "group-hover:ring-ring"
+            "group-hover:ring-primary group-hover:shadow-lg group-hover:shadow-primary/50"
         )}/>
       </div>
       <div className="absolute bottom-0 left-0 right-0 p-4">
