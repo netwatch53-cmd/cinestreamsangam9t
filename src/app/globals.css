@@ -4,34 +4,34 @@
 
 @layer base {
   :root {
-    --background: 0 0% 5.1%; /* #0D0D0D */
-    --foreground: 0 0% 100%; /* #FFFFFF */
-    
-    --card: 0 0% 16.5%; /* #2A2A2A */
-    --card-foreground: 0 0% 100%;
-    
-    --popover: 0 0% 10.2%;
-    --popover-foreground: 0 0% 100%;
-    
-    --primary: 357 91.7% 47.1%; /* #E50914 */
-    --primary-foreground: 0 0% 100%;
-    
-    --secondary: 0 0% 10.2%; /* #1A1A1A */
-    --secondary-foreground: 0 0% 100%;
-    
-    --muted: 0 0% 10.2%;
+    --background: 0 0% 7.5%; /* Slightly lighter than pure black */
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 7.5%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 358 79% 56%; /* Netflix Red */
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 0 0% 18%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 18%;
     --muted-foreground: 0 0% 63.9%;
-    
-    --accent: 357 91.7% 47.1%; /* #E50914 */
-    --accent-foreground: 0 0% 100%;
-    
-    --destructive: 0 84.2% 60.2%;
+
+    --accent: 0 0% 18%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 63% 31%;
     --destructive-foreground: 0 0% 98%;
-    
+
     --border: 0 0% 20%;
-    --input: 0 0% 16.5%;
-    --ring: 187 100% 50%; /* #00E5FF */
-    
+    --input: 0 0% 12%;
+    --ring: 358 79% 56%; /* Netflix Red for focus rings */
+
     --radius: 0.5rem;
 
     --chart-1: 12 76% 61%;
@@ -61,5 +61,5 @@
 }
 
 .glass-card {
-    @apply bg-black/30 backdrop-blur-sm border border-white/10 rounded-xl;
+    @apply bg-black/50 backdrop-blur-md border border-white/10 rounded-lg;
 }
